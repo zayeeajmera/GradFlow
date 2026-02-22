@@ -1,0 +1,13 @@
+{
+  "completed_courses": ["COMP SCI 200", "MATH 221", "COMP SCI 300"],
+  "in_progress_courses": [],
+  "pre_existing_credits": [],
+  "remaining_blocks": [
+    {"block_name": "CS Core", "needs_to_courses": ["COMP SCI 400", "COMP SCI 354", "COMP SCI 367"], "select_from_groups": [], "needed_courses": ["COMP SCI 400", "COMP SCI 354", "COMP SCI 367"]},
+    {"block_name": "Math Core", "needs_to_courses": ["MATH 222"], "select_from_groups": [], "needed_courses": ["MATH 222"]}
+  ],
+  "credits_earned": 75,
+  "credits_required_total": 120,
+  "credits_remaining": 45,
+  "warnings": []
+}

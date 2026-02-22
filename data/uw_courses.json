@@ -1,0 +1,1815 @@
+{
+  "courses": [
+    {
+      "id": "CS200",
+      "graph_id": "COMPSCI 200",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "title": "PROGRAMMING I"
+    },
+    {
+      "id": "CS220",
+      "graph_id": "COMPSCI 220",
+      "credits": 4,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "title": "DATA SCIENCE PROGRAMMING I"
+    },
+    {
+      "id": "CS272",
+      "graph_id": "COMPSCI 272",
+      "credits": 3,
+      "prerequisites": [
+        "CS472",
+        "LIS472"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO WEB DEVELOPMENT"
+    },
+    {
+      "id": "CS298",
+      "graph_id": "COMPSCI 298",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "DIRECTED STUDY IN COMPUTER SCIENCE"
+    },
+    {
+      "id": "CS300",
+      "graph_id": "COMPSCI 300",
+      "credits": 3,
+      "prerequisites": [
+        "CS200"
+      ],
+      "terms": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "title": "PROGRAMMING II"
+    },
+    {
+      "id": "CS304",
+      "graph_id": "COMPSCI 304",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "PEER COLLABORATION IN COMPUTER SCIENCES (WES-CS)"
+    },
+    {
+      "id": "CS310",
+      "graph_id": "COMPSCI 310",
+      "credits": 3,
+      "prerequisites": [
+        "MATH222"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "PROBLEM SOLVING USING COMPUTERS"
+    },
+    {
+      "id": "CS319",
+      "graph_id": "COMPSCI 319",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "DATA SCIENCE PROGRAMMING I FOR RESEARCH"
+    },
+    {
+      "id": "CS320",
+      "graph_id": "COMPSCI 320",
+      "credits": 4,
+      "prerequisites": [
+        "CS319"
+      ],
+      "terms": [
+        "Fall",
+        "Spring",
+        "Summer"
+      ],
+      "title": "DATA SCIENCE PROGRAMMING II"
+    },
+    {
+      "id": "CS368",
+      "graph_id": "COMPSCI 368",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "LEARNING A PROGRAMMING LANGUAGE"
+    },
+    {
+      "id": "CS400",
+      "graph_id": "COMPSCI 400",
+      "credits": 3,
+      "prerequisites": [
+        "CS300"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "PROGRAMMING III"
+    },
+    {
+      "id": "CS402",
+      "graph_id": "COMPSCI 402",
+      "credits": 3,
+      "prerequisites": [
+        "CS102",
+        "LIS102"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCING COMPUTER SCIENCE TO K-12 STUDENTS"
+    },
+    {
+      "id": "CS407",
+      "graph_id": "COMPSCI 407",
+      "credits": 3,
+      "prerequisites": [
+        "CS400"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "FOUNDATIONS OF MOBILE SYSTEMS AND APPLICATIONS"
+    },
+    {
+      "id": "CS412",
+      "graph_id": "COMPSCI 412",
+      "credits": 3,
+      "prerequisites": [
+        "CS240",
+        "CS200",
+        "MATH222"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO NUMERICAL METHODS"
+    },
+    {
+      "id": "CS520",
+      "graph_id": "COMPSCI 520",
+      "credits": 3,
+      "prerequisites": [
+        "CS240",
+        "CS400"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO THEORY OF COMPUTING"
+    },
+    {
+      "id": "CS536",
+      "graph_id": "COMPSCI 536",
+      "credits": 3,
+      "prerequisites": [
+        "CS354",
+        "CS400"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO PROGRAMMING LANGUAGES AND COMPILERS"
+    },
+    {
+      "id": "CS537",
+      "graph_id": "COMPSCI 537",
+      "credits": 3,
+      "prerequisites": [
+        "CS354"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO OPERATING SYSTEMS"
+    },
+    {
+      "id": "CS538",
+      "graph_id": "COMPSCI 538",
+      "credits": 3,
+      "prerequisites": [
+        "CS354",
+        "CS400"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO THE THEORY AND DESIGN OF PROGRAMMING LANGUAGES"
+    },
+    {
+      "id": "CS540",
+      "graph_id": "COMPSCI 540",
+      "credits": 3,
+      "prerequisites": [
+        "CS320",
+        "MATH211"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO ARTIFICIAL INTELLIGENCE"
+    },
+    {
+      "id": "CS541",
+      "graph_id": "COMPSCI 541",
+      "credits": 3,
+      "prerequisites": [
+        "MATH/STAT431",
+        "CS220",
+        "MATH345",
+        "STAT431"
+      ],
+      "terms": [
+        "Spring"
+      ],
+      "title": "THEORY & ALGORITHMS FOR DATA SCIENCE"
+    },
+    {
+      "id": "CS542",
+      "graph_id": "COMPSCI 542",
+      "credits": 3,
+      "prerequisites": [
+        "CS400"
+      ],
+      "terms": [
+        "Fall"
+      ],
+      "title": "INTRODUCTION TO SOFTWARE SECURITY"
+    },
+    {
+      "id": "CS544",
+      "graph_id": "COMPSCI 544",
+      "credits": 3,
+      "prerequisites": [
+        "CS320"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO BIG DATA SYSTEMS"
+    },
+    {
+      "id": "CS557",
+      "graph_id": "COMPSCI 557",
+      "credits": 3,
+      "prerequisites": [
+        "MATH341",
+        "CS354"
+      ],
+      "terms": [
+        "Spring"
+      ],
+      "title": "PARALLEL & THROUGHPUT- OPTIMIZED PROGRAMMING"
+    },
+    {
+      "id": "CS559",
+      "graph_id": "COMPSCI 559",
+      "credits": 3,
+      "prerequisites": [
+        "MATH222",
+        "CS400"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "COMPUTER GRAPHICS"
+    },
+    {
+      "id": "CS564",
+      "graph_id": "COMPSCI 564",
+      "credits": 3,
+      "prerequisites": [
+        "CS400",
+        "CS354"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "DATABASE MANAGEMENT SYSTEMS: DESIGN AND IMPLEMENTATION"
+    },
+    {
+      "id": "CS565",
+      "graph_id": "COMPSCI 565",
+      "credits": 3,
+      "prerequisites": [
+        "CS320"
+      ],
+      "terms": [
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO DATA VISUALIZATION"
+    },
+    {
+      "id": "CS566",
+      "graph_id": "COMPSCI 566",
+      "credits": 3,
+      "prerequisites": [
+        "STAT311",
+        "MATH345",
+        "CS400"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO COMPUTER VISION"
+    },
+    {
+      "id": "CS570",
+      "graph_id": "COMPSCI 570",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO HUMAN-COMPUTER INTERACTION"
+    },
+    {
+      "id": "CS571",
+      "graph_id": "COMPSCI 571",
+      "credits": 3,
+      "prerequisites": [
+        "CS400"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "BUILDING USER INTERFACES"
+    },
+    {
+      "id": "CS577",
+      "graph_id": "COMPSCI 577",
+      "credits": 3,
+      "prerequisites": [
+        "CS400",
+        "COMPSCI/MATH/STAT475",
+        "STAT475"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO ALGORITHMS"
+    },
+    {
+      "id": "CS578",
+      "graph_id": "COMPSCI 578",
+      "credits": 3,
+      "prerequisites": [
+        "CS300"
+      ],
+      "terms": [
+        "Fall"
+      ],
+      "title": "CONTEST-LEVEL PROGRAMMING"
+    },
+    {
+      "id": "CS620",
+      "graph_id": "COMPSCI 620",
+      "credits": 3,
+      "prerequisites": [
+        "CS400"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "COMPUTER SCIENCES CAPSTONE"
+    },
+    {
+      "id": "CS638",
+      "graph_id": "COMPSCI 638",
+      "credits": 3,
+      "prerequisites": [
+        "CS102",
+        "LIS102"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "UNDERGRADUATE TOPICS IN COMPUTING"
+    },
+    {
+      "id": "CS639",
+      "graph_id": "COMPSCI 639",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "UNDERGRADUATE ELECTIVE TOPICS IN COMPUTING"
+    },
+    {
+      "id": "CS640",
+      "graph_id": "COMPSCI 640",
+      "credits": 3,
+      "prerequisites": [
+        "CS354",
+        "CS400"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO COMPUTER NETWORKS"
+    },
+    {
+      "id": "CS642",
+      "graph_id": "COMPSCI 642",
+      "credits": 3,
+      "prerequisites": [
+        "CS537"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "INTRODUCTION TO INFORMATION SECURITY"
+    },
+    {
+      "id": "CS681",
+      "graph_id": "COMPSCI 681",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "SENIOR HONORS THESIS"
+    },
+    {
+      "id": "CS682",
+      "graph_id": "COMPSCI 682",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "SENIOR HONORS THESIS"
+    },
+    {
+      "id": "CS691",
+      "graph_id": "COMPSCI 691",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "SENIOR THESIS"
+    },
+    {
+      "id": "CS692",
+      "graph_id": "COMPSCI 692",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "SENIOR THESIS"
+    },
+    {
+      "id": "CS698",
+      "graph_id": "COMPSCI 698",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Spring"
+      ],
+      "title": "DIRECTED STUDY"
+    },
+    {
+      "id": "CS699",
+      "graph_id": "COMPSCI 699",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "DIRECTED STUDY"
+    },
+    {
+      "id": "CS701",
+      "graph_id": "COMPSCI 701",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "CONSTRUCTION OF COMPILERS"
+    },
+    {
+      "id": "CS702",
+      "graph_id": "COMPSCI 702",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "GRADUATE COOPERATIVE EDUCATION"
+    },
+    {
+      "id": "CS703",
+      "graph_id": "COMPSCI 703",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "PROGRAM VERIFICATION AND SYNTHESIS"
+    },
+    {
+      "id": "CS704",
+      "graph_id": "COMPSCI 704",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "PRINCIPLES OF PROGRAMMING LANGUAGES"
+    },
+    {
+      "id": "CS710",
+      "graph_id": "COMPSCI 710",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "COMPUTATIONAL COMPLEXITY"
+    },
+    {
+      "id": "CS736",
+      "graph_id": "COMPSCI 736",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "ADVANCED OPERATING SYSTEMS"
+    },
+    {
+      "id": "CS739",
+      "graph_id": "COMPSCI 739",
+      "credits": 3,
+      "prerequisites": [
+        "CS736"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "DISTRIBUTED SYSTEMS"
+    },
+    {
+      "id": "CS740",
+      "graph_id": "COMPSCI 740",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "ADVANCED COMPUTER NETWORKS"
+    },
+    {
+      "id": "CS744",
+      "graph_id": "COMPSCI 744",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "BIG DATA SYSTEMS"
+    },
+    {
+      "id": "CS758",
+      "graph_id": "COMPSCI 758",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "ADVANCED TOPICS IN COMPUTER ARCHITECTURE"
+    },
+    {
+      "id": "CS762",
+      "graph_id": "COMPSCI 762",
+      "credits": 3,
+      "prerequisites": [
+        "CS760"
+      ],
+      "terms": [
+        "Fall"
+      ],
+      "title": "ADVANCED DEEP LEARNING"
+    },
+    {
+      "id": "CS764",
+      "graph_id": "COMPSCI 764",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "TOPICS IN DATABASE MANAGEMENT SYSTEMS"
+    },
+    {
+      "id": "CS765",
+      "graph_id": "COMPSCI 765",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "DATA VISUALIZATION"
+    },
+    {
+      "id": "CS769",
+      "graph_id": "COMPSCI 769",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "ADVANCED NATURAL LANGUAGE PROCESSING"
+    },
+    {
+      "id": "CS772",
+      "graph_id": "COMPSCI 772",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "LEARNING BASED IMAGE SYNTHESIS AND MANIPULATION"
+    },
+    {
+      "id": "CS774",
+      "graph_id": "COMPSCI 774",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Spring"
+      ],
+      "title": "DATA EXPLORATION, CLEANING, AND INTEGRATION FOR DATA SCIENCE"
+    },
+    {
+      "id": "CS784",
+      "graph_id": "COMPSCI 784",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "FOUNDATIONS OF DATA MANAGEMENT"
+    },
+    {
+      "id": "CS787",
+      "graph_id": "COMPSCI 787",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "ADVANCED ALGORITHMS"
+    },
+    {
+      "id": "CS790",
+      "graph_id": "COMPSCI 790",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "MASTER'S THESIS"
+    },
+    {
+      "id": "CS799",
+      "graph_id": "COMPSCI 799",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "MASTER'S RESEARCH"
+    },
+    {
+      "id": "CS812",
+      "graph_id": "COMPSCI 812",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "ARITHMETIC ALGORITHMS"
+    },
+    {
+      "id": "CS838",
+      "graph_id": "COMPSCI 838",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "TOPICS IN COMPUTING"
+    },
+    {
+      "id": "CS839",
+      "graph_id": "COMPSCI 839",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "CORE TOPICS IN COMPUTING"
+    },
+    {
+      "id": "CS880",
+      "graph_id": "COMPSCI 880",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "TOPICS IN THEORETICAL COMPUTER SCIENCE"
+    },
+    {
+      "id": "CS899",
+      "graph_id": "COMPSCI 899",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "PRE-DISSERTATOR RESEARCH"
+    },
+    {
+      "id": "CS900",
+      "graph_id": "COMPSCI 900",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "ADVANCED SEMINAR IN COMPUTER SCIENCE"
+    },
+    {
+      "id": "CS990",
+      "graph_id": "COMPSCI 990",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "DISSERTATION"
+    },
+    {
+      "id": "CS999",
+      "graph_id": "COMPSCI 999",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": "DISSERTATOR RESEARCH"
+    },
+    {
+      "id": "CS502",
+      "graph_id": "COMPSCI/CURRIC 502",
+      "credits": 3,
+      "prerequisites": [
+        "CS300"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS579",
+      "graph_id": "COMPSCI/DS 579",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/DS/ISYE518",
+      "graph_id": "COMPSCI/DS/ISYE 518",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS252",
+      "graph_id": "COMPSCI/ECE 252",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS352",
+      "graph_id": "COMPSCI/ECE 352",
+      "credits": 3,
+      "prerequisites": [
+        "CS252"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS354",
+      "graph_id": "COMPSCI/ECE 354",
+      "credits": 3,
+      "prerequisites": [
+        "CS252",
+        "CS300"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS506",
+      "graph_id": "COMPSCI/ECE 506",
+      "credits": 3,
+      "prerequisites": [
+        "CS536",
+        "CS400"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS533",
+      "graph_id": "COMPSCI/ECE 533",
+      "credits": 3,
+      "prerequisites": [
+        "ECE330",
+        "MATH340"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS552",
+      "graph_id": "COMPSCI/ECE 552",
+      "credits": 3,
+      "prerequisites": [
+        "CS354",
+        "CS352"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS561",
+      "graph_id": "COMPSCI/ECE 561",
+      "credits": 3,
+      "prerequisites": [
+        "MATH/STAT431",
+        "COMPSCI/ECE/ME532"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS707",
+      "graph_id": "COMPSCI/ECE 707",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS750",
+      "graph_id": "COMPSCI/ECE 750",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS752",
+      "graph_id": "COMPSCI/ECE 752",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS755",
+      "graph_id": "COMPSCI/ECE 755",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS756",
+      "graph_id": "COMPSCI/ECE 756",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS757",
+      "graph_id": "COMPSCI/ECE 757",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS760",
+      "graph_id": "COMPSCI/ECE 760",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS761",
+      "graph_id": "COMPSCI/ECE 761",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS763",
+      "graph_id": "COMPSCI/ECE 763",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS766",
+      "graph_id": "COMPSCI/ECE 766",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS782",
+      "graph_id": "COMPSCI/ECE 782",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/ECE/EMA/EP/ME759",
+      "graph_id": "COMPSCI/ECE/EMA/EP/ME 759",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/ECE/ISYE524",
+      "graph_id": "COMPSCI/ECE/ISYE 524",
+      "credits": 3,
+      "prerequisites": [
+        "CS310",
+        "MATH320"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/ECE/MATH435",
+      "graph_id": "COMPSCI/ECE/MATH 435",
+      "credits": 3,
+      "prerequisites": [
+        "MATH375"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/ECE/ME532",
+      "graph_id": "COMPSCI/ECE/ME 532",
+      "credits": 3,
+      "prerequisites": [
+        "CS320",
+        "MATH340"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/ECE/ME539",
+      "graph_id": "COMPSCI/ECE/ME 539",
+      "credits": 3,
+      "prerequisites": [
+        "CS300"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/ECE/STAT861",
+      "graph_id": "COMPSCI/ECE/STAT 861",
+      "credits": 3,
+      "prerequisites": [
+        "CS761"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/EDPSYCH/PSYCH770",
+      "graph_id": "COMPSCI/EDPSYCH/PSYCH 770",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS526",
+      "graph_id": "COMPSCI/ISYE 526",
+      "credits": 3,
+      "prerequisites": [
+        "COMPSCI/ISYE/MATH/STAT525"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS719",
+      "graph_id": "COMPSCI/ISYE 719",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS723",
+      "graph_id": "COMPSCI/ISYE 723",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS727",
+      "graph_id": "COMPSCI/ISYE 727",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/ISYE/MATH425",
+      "graph_id": "COMPSCI/ISYE/MATH 425",
+      "credits": 3,
+      "prerequisites": [
+        "MATH340"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/ISYE/MATH728",
+      "graph_id": "COMPSCI/ISYE/MATH 728",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/ISYE/MATH730",
+      "graph_id": "COMPSCI/ISYE/MATH 730",
+      "credits": 3,
+      "prerequisites": [
+        "COMPSCI/ISYE/MATH/STAT726"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/ISYE/MATH/STAT525",
+      "graph_id": "COMPSCI/ISYE/MATH/STAT 525",
+      "credits": 3,
+      "prerequisites": [
+        "MATH341"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/ISYE/MATH/STAT726",
+      "graph_id": "COMPSCI/ISYE/MATH/STAT 726",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS102",
+      "graph_id": "COMPSCI/LIS 102",
+      "credits": 3,
+      "prerequisites": [
+        "MATH96"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS472",
+      "graph_id": "COMPSCI/LIS 472",
+      "credits": 3,
+      "prerequisites": [
+        "CS272"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS611",
+      "graph_id": "COMPSCI/LIS 611",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS612",
+      "graph_id": "COMPSCI/LIS 612",
+      "credits": 3,
+      "prerequisites": [
+        "CS611"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS613",
+      "graph_id": "COMPSCI/LIS 613",
+      "credits": 3,
+      "prerequisites": [
+        "CS612"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS614",
+      "graph_id": "COMPSCI/LIS 614",
+      "credits": 3,
+      "prerequisites": [
+        "CS613"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/LIS/STAT401",
+      "graph_id": "COMPSCI/LIS/STAT 401",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS240",
+      "graph_id": "COMPSCI/MATH 240",
+      "credits": 3,
+      "prerequisites": [
+        "MATH221"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS513",
+      "graph_id": "COMPSCI/MATH 513",
+      "credits": 3,
+      "prerequisites": [
+        "CS310",
+        "MATH341"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS514",
+      "graph_id": "COMPSCI/MATH 514",
+      "credits": 3,
+      "prerequisites": [
+        "MATH320",
+        "CS310",
+        "MATH521"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS714",
+      "graph_id": "COMPSCI/MATH 714",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS715",
+      "graph_id": "COMPSCI/MATH 715",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "COMPSCI/MATH/STAT475",
+      "graph_id": "COMPSCI/MATH/STAT 475",
+      "credits": 3,
+      "prerequisites": [
+        "MATH341"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS403",
+      "graph_id": "COMPSCI/STAT 403",
+      "credits": 3,
+      "prerequisites": [],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    },
+    {
+      "id": "CS471",
+      "graph_id": "COMPSCI/STAT 471",
+      "credits": 3,
+      "prerequisites": [
+        "MATH/STAT310",
+        "STAT340"
+      ],
+      "terms": [
+        "Fall",
+        "Spring"
+      ],
+      "title": ""
+    }
+  ],
+  "prereq_edges": [
+    [
+      "CS400",
+      "CS564"
+    ],
+    [
+      "CS354",
+      "CS564"
+    ],
+    [
+      "CS736",
+      "CS739"
+    ],
+    [
+      "ECE330",
+      "CS533"
+    ],
+    [
+      "MATH340",
+      "CS533"
+    ],
+    [
+      "MATH341",
+      "COMPSCI/MATH/STAT475"
+    ],
+    [
+      "COMPSCI/ISYE/MATH/STAT726",
+      "COMPSCI/ISYE/MATH730"
+    ],
+    [
+      "MATH/STAT431",
+      "CS561"
+    ],
+    [
+      "COMPSCI/ECE/ME532",
+      "CS561"
+    ],
+    [
+      "CS272",
+      "CS472"
+    ],
+    [
+      "CS761",
+      "COMPSCI/ECE/STAT861"
+    ],
+    [
+      "CS300",
+      "CS502"
+    ],
+    [
+      "MATH96",
+      "CS102"
+    ],
+    [
+      "MATH375",
+      "COMPSCI/ECE/MATH435"
+    ],
+    [
+      "CS400",
+      "CS571"
+    ],
+    [
+      "MATH/STAT431",
+      "CS541"
+    ],
+    [
+      "CS220",
+      "CS541"
+    ],
+    [
+      "MATH345",
+      "CS541"
+    ],
+    [
+      "CS354",
+      "CS538"
+    ],
+    [
+      "CS400",
+      "CS538"
+    ],
+    [
+      "CS354",
+      "CS537"
+    ],
+    [
+      "CS252",
+      "CS352"
+    ],
+    [
+      "CS320",
+      "CS540"
+    ],
+    [
+      "MATH211",
+      "CS540"
+    ],
+    [
+      "CS200",
+      "CS300"
+    ],
+    [
+      "MATH340",
+      "COMPSCI/ISYE/MATH425"
+    ],
+    [
+      "CS400",
+      "CS407"
+    ],
+    [
+      "CS612",
+      "CS613"
+    ],
+    [
+      "CS240",
+      "CS412"
+    ],
+    [
+      "CS200",
+      "CS412"
+    ],
+    [
+      "MATH222",
+      "CS412"
+    ],
+    [
+      "MATH222",
+      "CS559"
+    ],
+    [
+      "CS400",
+      "CS559"
+    ],
+    [
+      "COMPSCI/ISYE/MATH/STAT525",
+      "CS526"
+    ],
+    [
+      "CS611",
+      "CS612"
+    ],
+    [
+      "CS240",
+      "CS520"
+    ],
+    [
+      "CS400",
+      "CS520"
+    ],
+    [
+      "CS320",
+      "COMPSCI/ECE/ME532"
+    ],
+    [
+      "MATH340",
+      "COMPSCI/ECE/ME532"
+    ],
+    [
+      "MATH/STAT310",
+      "CS471"
+    ],
+    [
+      "STAT340",
+      "CS471"
+    ],
+    [
+      "CS400",
+      "CS577"
+    ],
+    [
+      "COMPSCI/MATH/STAT475",
+      "CS577"
+    ],
+    [
+      "CS319",
+      "CS320"
+    ],
+    [
+      "MATH341",
+      "CS557"
+    ],
+    [
+      "CS354",
+      "CS557"
+    ],
+    [
+      "STAT311",
+      "CS566"
+    ],
+    [
+      "MATH345",
+      "CS566"
+    ],
+    [
+      "CS400",
+      "CS566"
+    ],
+    [
+      "CS310",
+      "COMPSCI/ECE/ISYE524"
+    ],
+    [
+      "MATH320",
+      "COMPSCI/ECE/ISYE524"
+    ],
+    [
+      "CS613",
+      "CS614"
+    ],
+    [
+      "CS537",
+      "CS642"
+    ],
+    [
+      "CS310",
+      "CS513"
+    ],
+    [
+      "MATH341",
+      "CS513"
+    ],
+    [
+      "CS472",
+      "CS272"
+    ],
+    [
+      "CS354",
+      "CS536"
+    ],
+    [
+      "CS400",
+      "CS536"
+    ],
+    [
+      "CS354",
+      "CS640"
+    ],
+    [
+      "CS400",
+      "CS640"
+    ],
+    [
+      "CS760",
+      "CS762"
+    ],
+    [
+      "MATH221",
+      "CS240"
+    ],
+    [
+      "CS300",
+      "COMPSCI/ECE/ME539"
+    ],
+    [
+      "MATH341",
+      "COMPSCI/ISYE/MATH/STAT525"
+    ],
+    [
+      "CS536",
+      "CS506"
+    ],
+    [
+      "CS400",
+      "CS506"
+    ],
+    [
+      "CS354",
+      "CS552"
+    ],
+    [
+      "CS352",
+      "CS552"
+    ],
+    [
+      "MATH320",
+      "CS514"
+    ],
+    [
+      "CS310",
+      "CS514"
+    ],
+    [
+      "MATH521",
+      "CS514"
+    ],
+    [
+      "CS300",
+      "CS400"
+    ],
+    [
+      "CS300",
+      "CS578"
+    ],
+    [
+      "CS252",
+      "CS354"
+    ],
+    [
+      "CS300",
+      "CS354"
+    ],
+    [
+      "CS320",
+      "CS565"
+    ],
+    [
+      "CS320",
+      "CS544"
+    ],
+    [
+      "CS102",
+      "CS638"
+    ],
+    [
+      "CS400",
+      "CS620"
+    ],
+    [
+      "MATH222",
+      "CS310"
+    ],
+    [
+      "CS400",
+      "CS542"
+    ],
+    [
+      "CS102",
+      "CS402"
+    ]
+  ]
+}
