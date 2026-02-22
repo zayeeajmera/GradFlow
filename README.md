@@ -1,6 +1,6 @@
 # GradFLow: UW–Madison DARS Degree Planner
 
-MVP web app that generates a personalized graduation plan for UW–Madison Computer Science majors using your DARS report and course data from [static.uwcourses.com](https://static.uwcourses.com/).
+MVP web app that generates a personalized graduation plan for UW–Madison students using your DARS report and course data from [static.uwcourses.com](https://static.uwcourses.com/).
 
 ## Features
 
